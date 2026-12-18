@@ -31,3 +31,11 @@ main section[id],.timeline article[id]{scroll-margin-top:16px!important}
 [data-high-contrast=true] .site-chrome{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}
 @media(forced-colors:active){.site-chrome{background:Canvas;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media print{.site-chrome{position:static;-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+@media(max-width:760px){
+  .site-header nav a:first-child{grid-column:1/-1}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .site-header nav{gap:8px}
+  .site-header nav a{padding-inline:3px}
+}
